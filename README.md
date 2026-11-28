@@ -1,4 +1,8 @@
-# haskell-hello-world
+<p align="center"><img src="docs/assets/banner.png" alt="haskell-hello-world: Learn Haskell basics step by step with examples you run in GHCi" width="880"></p>
+<p align="center"><strong>Learn Haskell basics step by step with examples you run in GHCi</strong></p>
+<p align="center"><a href="https://github.com/conao3/haskell-hello-world/stargazers"><img src="https://img.shields.io/github/stars/conao3/haskell-hello-world?style=flat" alt="GitHub stars"></a></p>
+<p align="center"><a href="#getting-started">Getting Started</a> | <a href="#examples">Examples</a> | <a href="#development-tools">Development Tools</a> | <a href="#license">License</a></p>
+<h1>haskell-hello-world</h1>
 
 A hands-on introduction to Haskell fundamentals using GHCi (the Glasgow Haskell Compiler interactive environment).
 
